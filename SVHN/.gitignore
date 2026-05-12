@@ -1,0 +1,3 @@
+data/
+checkpoints_every_epoch/
+checkpoints_best_only/
